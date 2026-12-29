@@ -96,6 +96,7 @@ jupyter notebook main.ipynb
 
 ## 👤 Author
 **Ayush Singh**
+
 Mining Engineering, NIT Raipur
 
 GitHub: @19ayush07
