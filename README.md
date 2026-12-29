@@ -52,7 +52,7 @@ The system enables users to upload mining engineering documents (PDF format), ex
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Prakher333/rag-document-ai-assistant.git
+git clone https://github.com/19ayush07/rag-document-ai-assistant.git
 cd rag-document-ai-assistant
 ```
 
@@ -95,7 +95,9 @@ jupyter notebook main.ipynb
 ---
 
 ## 👤 Author
+**Ayush Singh**
+Mining Engineering, NIT Raipur
 
-**Prakher Dwivedi**  
-Mining Engineering, NIT Raipur  
-*Research Interests:* Artificial Intelligence, Machine Learning, Mining Informatics
+GitHub: @19ayush07
+ 
+Interests: Artificial Intelligence, Machine Learning, Data Analytics, and Mining Informatics.
